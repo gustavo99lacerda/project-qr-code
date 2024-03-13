@@ -1,0 +1,134 @@
+{
+  "header": {
+    "como_funciona": "Cómo funciona"
+  },
+  "footer": {
+    "direitos": "© 2022 - Todos los derechos reservados"
+  },
+  "como_criar": {
+    "titulo": "Cómo crear tu código QR",
+    "escolha": "Elige el contenido de tu código QR",
+    "insira": "Inserta la información necesaria",
+    "clique": "Haz clic en Generar código QR",
+    "seu_qrcode": "¡Tu código QR está listo para descargar!"
+  },
+  "tipos_qrcode": {
+    "titulo": "Tipos de código QR",
+    "url": "URL",
+    "whatsapp": "Whatsapp",
+    "texto": "Texto",
+    "vcard": "V-card",
+    "evento": "Evento",
+    "email": "Email",
+    "telefone": "Teléfono",
+    "wifi": "Wi-Fi",
+    "gps": "GPS",
+    "url_desc": "Comparte cualquier sitio web",
+    "whatsapp_desc": "Envía un mensaje por Whatsapp",
+    "texto_desc": "Comparte un texto",
+    "vcard_desc": "Comparte tu v-card",
+    "evento_desc": "Comparte un evento",
+    "email_desc": "Comparte un mensaje al correo electrónico que desees",
+    "telefone_desc": "Comparte un número de teléfono para recibir llamadas",
+    "wifi_desc": "Comparte el nombre y contraseña de una red Wi-Fi",
+    "gps_desc": "Comparte una ubicación"
+  },
+  "escolhe_qrcode": {
+    "titulo": "El contenido del código QR será:",
+    "url": "URL",
+    "whatsapp": "Whatsapp",
+    "texto": "Texto",
+    "vcard": "V-card",
+    "evento": "Evento",
+    "email": "Email",
+    "telefone": "Teléfono",
+    "wifi": "Wi-Fi",
+    "gps": "GPS"
+  },
+  "botao": {
+    "botao_gerar": "Generar código QR",
+    "download": "Descargar",
+    "png": "PNG (fondo transparente)",
+    "svg": "SVG (alta resolución)"
+  },
+  "validacao": {
+    "campo_obrigatorio": "¡Este campo es obligatorio!",
+    "email_invalido": "¡Este correo electrónico es inválido!"
+  },
+  "form_email": {
+    "enviar": "Enviar correo electrónico a",
+    "assunto": "Asunto",
+    "mensaje": "Mensaje",
+    "escreva_endereco": "Dirección de correo electrónico",
+    "escreva_assunto": "Asunto del correo electrónico",
+    "escreva_mensaje": "Mensaje del cuerpo del correo electrónico",
+    "info": "Escanear el código QR enviará este correo electrónico"
+  },
+  "form_evento": {
+    "escreva_nome": "Nombre del evento",
+    "escreva_local": "Lugar del evento",
+    "nome_evento": "Nombre del evento",
+    "local_evento": "Lugar del evento",
+    "data_inicio": "Fecha de inicio",
+    "data_termino": "Fecha de término",
+    "horario_inicio": "Hora de inicio",
+    "horario_termino": "Hora de término",
+    "info": "Escanear el código QR abrirá un enlace con los datos del evento, pudiendo añadirlo al calendario."
+  },
+  "form_telefone": {
+    "insira_numero": "Ingresa un número de teléfono",
+    "info": "Escanear el código QR llamará a este número"
+  },
+  "form_texto": {
+    "escreva_texto": "Texto que deseas compartir",
+    "insira_texto": "Ingresa un texto",
+    "info": "Escanear el código QR abrirá este texto"
+  },
+  "form_url": {
+    "insira_url": "Ingresa una URL",
+    "url_compartilhar": "URL que deseas compartir",
+    "info": "Escanear el código QR abrirá este texto"
+  },
+  "form_vcard": {
+    "nome": "Nombre",
+    "sobrenome": "Apellido",
+    "email": "Correo electrónico",
+    "telefone": "Teléfono",
+    "empresa": "Empresa",
+    "cargo": "Cargo",
+    "endereco": "Dirección",
+    "cidade": "Ciudad",
+    "cep": "Código Postal",
+    "escreva_nome": "Nombre para la tarjeta",
+    "escreva_sobrenome": "Apellido",
+    "escreva_email": "Correo electrónico",
+    "escreva_empresa": "Empresa en la que trabajas",
+    "escreva_cargo": "Cargo que ocupas",
+    "escreva_endereco": "Dirección",
+    "escreva_cidade": "Ciudad",
+    "info": "Escanear el código QR abrirá un enlace con los datos de la v-card"
+  },
+  "form_whatsapp": {
+    "insira_numero": "Ingresa un número de celular",
+    "mensaje": "Mensaje",
+    "escreva_mensaje": "Mensaje que deseas compartir",
+    "info": "Escanear el código QR enviará el mensaje al número de teléfono ingresado"
+  },
+  "form_wifi": {
+    "senha": "Contraseña",
+    "nome_rede": "Nombre de la red",
+    "escreva_senha": "Contraseña de la red",
+    "escreva_nome": "Nombre de la red que deseas compartir",
+    "info": "Escanear el código QR se conectará al Wi-Fi."
+  },
+  "form_gps": {
+    "endereco": "Dirección",
+    "escreva_endereco": "Dirección que deseas compartir",
+    "info": "Escanear el código QR abrirá la dirección ingresada."
+  },
+  "pagina_erros": {
+    "titulo": "¡Ups! Tengo problemas para mostrar este contenido...",
+    "texto_aviso": "Se produjo un error al cargar la página. Le sugerimos que haga clic en el botón de inicio para regresar a la página de inicio.",
+    "voltar_pagina_inicial": "Ir a la pagina principal"
+    }
+}
