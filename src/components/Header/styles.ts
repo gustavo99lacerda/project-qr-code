@@ -14,18 +14,6 @@ export const HeaderStyled = styled.header<IStyledProps>`
   justify-content: space-between;
   background-color: ${tokens['token-neutralcolor-light-100']};
 `
-export const BoxIconeTitulo = styled(Box) <IStyledProps>`
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-`
-
-export const TextoTitulo = styled.span <IStyledProps>`
-  margin:  ${props => (props.$margin ? "0px 0px 0px 6.5px" : "0px 0px 0px 4.5px")};
-  font-size: ${props => (props.$fontsize ? "20px" : "15px")};
-  color: ${tokens['token-brandcolor-primary-dark']};
-  font-weight: 600;
-`
 
 export const BotaoComoFunciona = styled(Button) <IStyledProps>`
   &.MuiButton-root{

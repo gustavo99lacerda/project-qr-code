@@ -1,4 +1,4 @@
-import React, { ChangeEvent, ReactNode, useEffect, useRef } from 'react'
+import { ChangeEvent, ReactNode, useEffect, useRef } from 'react'
 import { useField } from '@unform/core'
 import { InputAdornment } from '@material-ui/core'
 import { Container, ContainerErros, IconeErro, StyledTextField, TextoErro, TextoTitulo } from './styles'

@@ -44,6 +44,8 @@ function ComponenteDatePicker({
 
   const { mediaQuery, translation } = useHooks()
 
+  const languageDefault = navigator.language
+
   return (
     <>
       <TextoTitulo
@@ -65,8 +67,8 @@ function ComponenteDatePicker({
         margin={margin || "none"}
         fullWidth
         mask='__/__/____'
-        format='dd/MM/yyyy'
-        placeholder={placeholder || "dd/mm/aaaa"}
+        format={languageDefault === 'en-GB' ? 'MM/dd/yyyy' : 'dd/MM/yyyy'}
+        placeholder={placeholder || languageDefault === 'en-GB' ? "mm/dd/aaaa" :"dd/mm/aaaa" }
         value={value || null}
         onChange={onChange}
         variant="dialog"

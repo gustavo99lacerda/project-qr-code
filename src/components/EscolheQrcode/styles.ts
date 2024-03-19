@@ -59,7 +59,7 @@ export const BoxBotoes = styled.div<IStyledProps>`
   }
 
   &::-webkit-scrollbar-thumb {
-    background-color: #041D5D;
+    background-color: #35424f;
     border-radius: 8px;
     border: 3px solid transparent;
   }
@@ -108,11 +108,11 @@ export const BotaoDownloadQrcode = styled(Button) <IStyledProps>`
   &.MuiButtonBase-root.Mui-disabled{
     background: #AEC3D2;
     border-radius: 4px;
-    color: #4D5C6C;
+    color: #35424f;
 
     svg path,
     svg {
-      fill: #4D5C6C;
+      fill: #35424f;
     }
   }
 `

@@ -26,7 +26,7 @@ export const KeyBoardDatePickerStyled = styled(KeyboardDatePicker) <IStyledProps
       padding: 0px;
     }
     .MuiInputBase-input.Mui-disabled{
-      color: #4D5C6C;
+      color: #35424f;
       font-weight: 400;
       line-height: 136%;
     }

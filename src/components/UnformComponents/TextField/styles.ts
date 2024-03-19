@@ -20,6 +20,9 @@ export const StyledTextField = styled(TextField)`
     font-size: 12px;
     background-color: white;
   }
+  &.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline{
+    border-color: black;
+  }
 `
 
 export const ContainerErros = styled(Box) <IStyledProps>`
