@@ -10,7 +10,7 @@ import { RootState } from "../../redux/store";
 
 export function AccordionIconQrCode() {
 
-  const { dispatch } = useHooks()
+  const { dispatch, translation } = useHooks()
 
   const { iconQrcode } = useSelector((state: RootState) => state)
 
@@ -57,17 +57,17 @@ export function AccordionIconQrCode() {
         expandIcon={<ExpandMore />}
       >
         <ImageOutlinedIcon />
-        <span className="title">Logotipo</span>
+        <span className="title">{translation("logotipo")}</span>
       </AccordionSummary>
       <AccordionDetails >
         <div className="content-infos">
           <div className="text-infos">
-            <span className="info-one">Faça o upload do seu logo</span>
-            <span className="info-two">somente arquivos .jpg, .png, .sgv e .ico</span>
+            <span className="info-one">{translation("upload_logo")}</span>
+            <span className="info-two">{translation("somente_arquivos")}</span>
           </div>
           <div className="content-input">
             <label htmlFor="up-img">
-              Fazer upload da imagem
+            {translation("upload_imagem")}
             </label>
             <input
               accept=".jpg,.jpeg,.svg,.png,.ico"
@@ -78,7 +78,7 @@ export function AccordionIconQrCode() {
           </div>
         </div>
         <div className="content-img-standard">
-          <span>Ou escolha uma das imagens abaixo</span>
+          <span>{translation("escolha_imagens")}</span>
           <div className="icons-standard">
             {iconQrcode.uploadsImgs.map((item, index) => (
               <IconButton

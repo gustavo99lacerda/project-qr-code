@@ -1,0 +1,136 @@
+{
+    "upload_logo": "Upload your logo",
+    "logotipo": "Logo",
+    "somente_arquivos": "Only .jpg, .png, .sgv, and .ico files allowed",
+    "upload_imagem": "Upload Image",
+    "escolha_imagens": "Or choose one of the images below",
+    "header": {
+        "como_funciona": "How it works"
+    },
+    "como_criar": {
+        "titulo": "How to create your QR Code",
+        "escolha": "Choose the content of your QR Code",
+        "insira": "Insert the necessary information",
+        "clique": "Click Generate QR Code",
+        "seu_qrcode": "Your QR Code is ready for download!"
+    },
+    "tipos_qrcode": {
+        "titulo": "Types of QR Code",
+        "url": "URL",
+        "whatsapp": "Whatsapp",
+        "texto": "Text",
+        "vcard": "V-card",
+        "evento": "Event",
+        "email": "Email",
+        "telefone": "Phone",
+        "wifi": "Wi-Fi",
+        "gps": "GPS",
+        "url_desc": "Share any website",
+        "whatsapp_desc": "Send a message via Whatsapp",
+        "texto_desc": "Share a text",
+        "vcard_desc": "Share your v-card",
+        "evento_desc": "Share an event",
+        "email_desc": "Share a message to the email you desire",
+        "telefone_desc": "Share a phone number to receive calls",
+        "wifi_desc": "Share the name and password of a Wi-Fi network",
+        "gps_desc": "Share a location"
+    },
+    "escolhe_qrcode": {
+        "titulo": "The content of the QR Code will be:",
+        "url": "URL",
+        "whatsapp": "Whatsapp",
+        "texto": "Text",
+        "vcard": "V-card",
+        "evento": "Event",
+        "email": "Email",
+        "telefone": "Phone",
+        "wifi": "Wi-fi",
+        "gps": "GPS"
+    },
+    "botao": {
+        "botao_gerar": "Generate QR Code",
+        "download": "Download",
+        "png": "PNG (transparent background)",
+        "svg": "SVG (high resolution)"
+    },
+    "validacao": {
+        "campo_obrigatorio": "This field is required!",
+        "email_invalido": "This email is invalid!"
+    },
+    "form_email": {
+        "enviar": "Send email to",
+        "assunto": "Subject",
+        "mensagem": "Message",
+        "escreva_endereco": "Email address",
+        "escreva_assunto": "Email subject",
+        "escreva_mensagem": "Email body message",
+        "info": "Scanning the QR Code will send this email"
+    },
+    "form_evento": {
+        "escreva_nome": "Event name",
+        "escreva_local": "Event location",
+        "nome_evento": "Event name",
+        "local_evento": "Event location",
+        "data_inicio": "Start date",
+        "data_termino": "End date",
+        "horario_inicio": "Start time",
+        "horario_termino": "End time",
+        "info": "Scanning the QR Code will open a link with event details, allowing addition to calendar."
+    },
+    "form_telefone": {
+        "insira_numero": "Enter a phone number",
+        "info": "Scanning the QR Code will dial this number"
+    },
+    "form_texto": {
+        "escreva_texto": "Text you want to share",
+        "insira_texto": "Enter some text",
+        "info": "Scanning the QR Code will open this text"
+    },
+    "form_url": {
+        "insira_url": "Enter a URL",
+        "url_compartilhar": "URL you want to share",
+        "info": "Scanning the QR Code will open this text"
+    },
+    "form_vcard": {
+        "nome": "Name",
+        "sobrenome": "Last Name",
+        "email": "Email",
+        "telefone": "Phone",
+        "empresa": "Company",
+        "cargo": "Position",
+        "endereco": "Address",
+        "cidade": "City",
+        "cep": "ZIP Code",
+        "escreva_nome": "Name for the card",
+        "escreva_sobrenome": "Last Name",
+        "escreva_email": "Email",
+        "escreva_empresa": "Company you work for",
+        "escreva_cargo": "Position you hold",
+        "escreva_endereco": "Address",
+        "escreva_cidade": "City",
+        "info": "Scanning the QR Code will open a link with v-card data"
+    },
+    "form_whatsapp": {
+        "insira_numero": "Enter a mobile number",
+        "mensagem": "Message",
+        "escreva_mensagem": "Message you want to share",
+        "info": "Scanning the QR Code will send the message to the filled phone number"
+    },
+    "form_wifi": {
+        "senha": "Password",
+        "nome_rede": "Network Name",
+        "escreva_senha": "Network Password",
+        "escreva_nome": "Name of the network you wish to share",
+        "info": "Scanning the QR Code will connect to the Wi-Fi."
+    },
+    "form_gps": {
+        "endereco": "Address",
+        "escreva_endereco": "Address you wish to share",
+        "info": "Scanning the QR Code will open the filled address."
+    },
+    "pagina_erros": {
+        "titulo": "Oops! I'm having trouble displaying this content...",
+        "texto_aviso": "An error occurred while loading the page. We suggest you click the home button to return to the home page.",
+        "voltar_pagina_inicial": "Go to the home page"
+    }
+}

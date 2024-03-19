@@ -1,8 +1,11 @@
 {
+  "upload_logo": "Faça o upload do seu logo",
+  "logotipo": "Logotipo",
+  "somente_arquivos": "somente arquivos .jpg, .png, .sgv e .ico",
+  "upload_imagem": "Fazer upload da imagem",
+  "escolha_imagens": "Ou escolha uma das imagens abaixo",
   "header": {
     "como_funciona": "Como funciona"
-  },
-  "footer": {
   },
   "como_criar": {
     "titulo": "Como criar seu QR Code",

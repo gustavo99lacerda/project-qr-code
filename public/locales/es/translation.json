@@ -1,9 +1,11 @@
 {
+  "upload_logo": "Sube tu logotipo",
+  "logotipo": "Logotipo",
+  "somente_arquivos": "solo archivos .jpg, .png, .svg y .ico",
+  "upload_imagem": "Subir imagen",
+  "escolha_imagens": "O elige una de las imágenes abajo",
   "header": {
     "como_funciona": "Cómo funciona"
-  },
-  "footer": {
-    "direitos": "© 2022 - Todos los derechos reservados"
   },
   "como_criar": {
     "titulo": "Cómo crear tu código QR",
@@ -130,5 +132,5 @@
     "titulo": "¡Ups! Tengo problemas para mostrar este contenido...",
     "texto_aviso": "Se produjo un error al cargar la página. Le sugerimos que haga clic en el botón de inicio para regresar a la página de inicio.",
     "voltar_pagina_inicial": "Ir a la pagina principal"
-    }
+  }
 }
