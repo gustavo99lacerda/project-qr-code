@@ -125,6 +125,8 @@
   },
   "form_gps": {
     "endereco": "Endereço",
+    "nenhuma_encontrada": "Nenhuma opção encontrada.",
+    "carregando": "Carregando sugestões",
     "escreva_endereco": "Endereço que deseja compartilhar",
     "info": "Escanear o QR Code irá abrir o endereço preenchido."
   },

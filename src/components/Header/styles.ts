@@ -31,3 +31,9 @@ export const BotaoComoFunciona = styled(Button) <IStyledProps>`
     }
   }
 `
+export const ImgFlags = styled.img`
+    width: 65px;
+    height: 45px;
+    margin-right: 16px;
+    cursor: pointer;
+`

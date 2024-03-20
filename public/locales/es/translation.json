@@ -125,9 +125,11 @@
   },
   "form_gps": {
     "endereco": "Dirección",
-    "escreva_endereco": "Dirección que deseas compartir",
-    "info": "Escanear el código QR abrirá la dirección ingresada."
-  },
+    "nenhuma_encontrada": "Ninguna opción encontrada.",
+    "carregando": "Cargando sugerencias",
+    "escreva_endereco": "Escriba la dirección que desea compartir",
+    "info": "Escanear el código QR abrirá la dirección completada."
+  },  
   "pagina_erros": {
     "titulo": "¡Ups! Tengo problemas para mostrar este contenido...",
     "texto_aviso": "Se produjo un error al cargar la página. Le sugerimos que haga clic en el botón de inicio para regresar a la página de inicio.",

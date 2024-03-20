@@ -1,9 +1,8 @@
 import { useHooks } from '../../hooks/useHooks';
-import { BotaoComoFunciona, HeaderStyled } from './styles';
+import { BotaoComoFunciona, HeaderStyled, ImgFlags } from './styles';
 import br from '../../assets/flags/br.svg';
 import en from '../../assets/flags/en.svg';
 import es from '../../assets/flags/es.svg';
-import { Button } from '@material-ui/core';
 import { useTranslation } from 'react-i18next';
 
 export function Header() {
@@ -29,9 +28,7 @@ export function Header() {
     >
       <div>
         {listLanguages.map((language) => (
-          <Button style={{ width: 40, height: 40 }} onClick={() => mudarLinguagem(language.language)}>
-            <img src={language.img} />
-          </Button>
+          <ImgFlags key={language.language} src={language.img} onClick={() => mudarLinguagem(language.language)} />
         ))}
       </div>
       <BotaoComoFunciona

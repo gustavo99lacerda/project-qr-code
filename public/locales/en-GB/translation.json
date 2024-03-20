@@ -125,9 +125,11 @@
     },
     "form_gps": {
         "endereco": "Address",
-        "escreva_endereco": "Address you wish to share",
+        "nenhuma_encontrada": "No options found.",
+        "carregando": "Loading suggestions",
+        "escreva_endereco": "Address you want to share",
         "info": "Scanning the QR Code will open the filled address."
-    },
+    },    
     "pagina_erros": {
         "titulo": "Oops! I'm having trouble displaying this content...",
         "texto_aviso": "An error occurred while loading the page. We suggest you click the home button to return to the home page.",

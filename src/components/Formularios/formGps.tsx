@@ -140,8 +140,8 @@ export function FormGps() {
           option.label === value.label)}
         filterOptions={listPlace => listPlace}
         loading={carregando}
-        loadingText="Carregando sugestões"
-        noOptionsText="Nenhuma opção encontrada."
+        loadingText={translation("form_gps.carregando")}
+        noOptionsText={translation("form_gps.nenhuma_encontrada")}
         renderOption={(props, option) => (
           <li {...props} key={option.id}>
             {option.label}
