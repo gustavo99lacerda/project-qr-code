@@ -33,7 +33,7 @@ export function TimePicker({
         renderInput={(params) => (
           <TextField5
             propsiconcolor={value?.isValid()
-              ? tokens['token-brandcolor-primary-dark']
+              ? tokens['token-primary-dark']
               : tokens['token-dangercolor-medium']}
             propsbordercolor={value?.isValid()
               ? "#0000003b"

@@ -40,7 +40,7 @@ export const StyledStepper = styled(Stepper) <IStyledProps>`
     border-top-width: 1px;
   }
   .MuiStepConnector-line {
-    border-color: ${tokens['token-brandcolor-primary-dark']};
+    border-color: ${tokens['token-primary-dark']};
   }
   .MuiStepConnector-alternativeLabel {
     top: 28px;
@@ -50,7 +50,7 @@ export const StyledStepper = styled(Stepper) <IStyledProps>`
   .MuiSvgIcon-root {
     height: ${props => (props.$height ? "56px" : "31px")};
     width: ${props => (props.$width ? "56px" : "31px")};
-    color: ${tokens['token-brandcolor-primary-dark']};
+    color: ${tokens['token-primary-dark']};
   }
   .MuiStepLabel-iconContainer {
     padding-right: 12px;

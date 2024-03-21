@@ -97,7 +97,7 @@ export const BotaoDownloadQrcode = styled(Button) <IStyledProps>`
     padding: ${props => (props.$padding ? "0px 55px 0px 55px" : "0px 35px 0px 35px")};
     height: ${props => (props.$height ? "38px" : "47px")};
     width: ${props => (props.$width ? "251px" : "202px")};
-    background-color: ${tokens['token-brandcolor-primary-dark']};
+    background-color: ${tokens['token-primary-dark']};
     color: ${tokens['token-neutralcolor-light-100']};
 
     svg path,

@@ -21,7 +21,7 @@ const estilo = createTheme({
         borderRadius: '8px'
       },
       containedSecondary: {
-        color: tokens['token-brandcolor-primary-medium'],
+        color: tokens['token-primary-medium'],
         borderRadius: 12,
         display: 'flex',
         alignItems: 'center',

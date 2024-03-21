@@ -30,5 +30,5 @@ export const Texto = styled.span<IStyledProps>`
   margin: ${props => (props.$margin ? "0px 0px 0px 8px" : "0px 0px 0px 6px")};
   font-weight: 500;
   font-size: ${props => (props.$fontsize ? "14px" : "12px")};
-  color: ${tokens['token-brandcolor-primary-dark']};
+  color: ${tokens['token-primary-dark']};
 `

@@ -58,7 +58,7 @@ function ComponenteDatePicker({
           ? "#0000003b"
           : tokens['token-dangercolor-medium']}
         propsiconcolor={valid
-          ? tokens['token-brandcolor-primary-dark']
+          ? tokens['token-primary-dark']
           : tokens['token-dangercolor-medium']}
         name={name}
         helperText=""

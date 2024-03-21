@@ -27,7 +27,7 @@ export const BoxIcone = styled(Box) <IStyledProps>`
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid ${tokens['token-brandcolor-primary-dark']};
+    border: 1px solid ${tokens['token-primary-dark']};
     height: ${props => (props.$height ? "81px" : "40px")};
     width: ${props => (props.$width ? "81px" : "40px")};
   }

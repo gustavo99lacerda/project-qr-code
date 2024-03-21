@@ -40,7 +40,7 @@ export const Botao = styled(Button) <IStyledProps>`
     border-radius: 4px;
     height: 46px;
     width: 249px;
-    background-color: ${tokens['token-brandcolor-primary-dark']};
+    background-color: ${tokens['token-primary-dark']};
     color: ${tokens['token-neutralcolor-light-100']};
   }
 `

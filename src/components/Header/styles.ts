@@ -24,10 +24,10 @@ export const BotaoComoFunciona = styled(Button) <IStyledProps>`
     height: 38px;
     border-radius: 4px;
     display: ${props => (props.$display ? "flex" : "none")};
-    background-color: ${tokens['token-brandcolor-primary-dark']};
+    background-color: ${tokens['token-primary-dark']};
     color: ${tokens['token-neutralcolor-light-100']};
     :hover{
-      background-color: ${tokens['token-brandcolor-primary-dark']};
+      background-color: ${tokens['token-primary-dark']};
     }
   }
 `

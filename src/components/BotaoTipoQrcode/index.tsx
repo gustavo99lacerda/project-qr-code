@@ -21,7 +21,7 @@ export function BotaoTipoQrcode({ texto, icone, onClick, selecionado }: Props) {
       $height={mediaQuery}
       style={{
         border: `1px solid ${selecionado
-          ? tokens['token-brandcolor-primary-dark']
+          ? tokens['token-primary-dark']
           : tokens['token-neutralcolor-light-500']}`,
       }}
       onClick={onClick}>
