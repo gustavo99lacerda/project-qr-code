@@ -4,16 +4,16 @@ import styled from 'styled-components'
 export const SAccordion = styled(Accordion)`
   &.MuiAccordion-root {
     transition: none;
-    border-radius: 0.5rem;
+    border-radius: 8px;
     border: 1px solid #AEC3D2;
     background: #FFF;
-    margin: 2rem 0 0 0;
+    margin: 32px 0 0 0;
     width: 100%;
     min-height: 56px;
   }
 
   &.MuiAccordion-root.Mui-expanded {
-    margin: 2rem 0 0 0;
+    margin: 32px 0 0 0;
   }
 
   &.MuiPaper-elevation1 {
@@ -53,11 +53,11 @@ export const SAccordion = styled(Accordion)`
 
   .title {
     color: #1F2933;
-    /* font-size: 1.25rem; */
+    /* font-size: 20px; */
     font-style: normal;
     font-weight: 500;
     line-height: 120%;
-    margin-left: 0.5rem;
+    margin-left: 8px;
   }
 
   .content-infos {
@@ -65,8 +65,8 @@ export const SAccordion = styled(Accordion)`
     flex-wrap: wrap;
     justify-content: space-between;
     width: 100%;
-    gap: 1rem;
-    margin: 0 0 1rem 0;
+    gap: 16px;
+    margin: 0 0 16px 0;
   }
 
   .text-infos {
@@ -77,29 +77,29 @@ export const SAccordion = styled(Accordion)`
 
   .info-one {
     color: #35424F;
-    font-size: 1rem;
+    font-size: 16px;
     font-weight: 500;
-    line-height: 120%; /* 1.2rem */
-    margin: 0 0 0.5rem 0;
+    line-height: 120%; /* 19.2px */
+    margin: 0 0 8px 0;
   }
   .info-two {
     color: #35424F;
-    font-size: 0.875rem;
+    font-size: 14px;
     font-weight: 300;
-    line-height: 136%; /* 1.19rem */
+    line-height: 136%; /* 19.04px */
   }
 
   .content-input {
     label {
       display: inline-block;
-      padding: 0.75rem 1rem;
+      padding: 12px 16px;
       background-color: transparent;
       border-radius: 4px;
       color: #02226A;
-      font-size: 0.875rem;
+      font-size: 14px;
       font-style: normal;
       font-weight: 500;
-      line-height: 100%; /* 0.875rem */
+      line-height: 100%; /* 14px */
       border: 1px solid #02226A;
       cursor: pointer;
     }
@@ -112,12 +112,12 @@ export const SAccordion = styled(Accordion)`
   .content-img-standard {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 8px;
 
     .selected.MuiIconButton-root,
     .not-selected.MuiIconButton-root {
-      padding: 1rem;
-      border-radius: 0.5rem;
+      padding: 16px;
+      border-radius: 8px;
       border: 1px solid #AEC3D2;
       min-height: 57px;
       min-width: 57px;
@@ -136,6 +136,6 @@ export const SAccordion = styled(Accordion)`
   .icons-standard {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 8px;
   }
 `
