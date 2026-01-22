@@ -67,8 +67,8 @@ function ComponenteDatePicker({
         margin={margin || "none"}
         fullWidth
         mask='__/__/____'
-        format={languageDefault === 'en-GB' ? 'MM/dd/yyyy' : 'dd/MM/yyyy'}
-        placeholder={placeholder || languageDefault === 'en-GB' ? "mm/dd/aaaa" :"dd/mm/aaaa" }
+        format={languageDefault === 'en' ? 'MM/dd/yyyy' : 'dd/MM/yyyy'}
+        placeholder={placeholder || languageDefault === 'en' ? "mm/dd/aaaa" :"dd/mm/aaaa" }
         value={value || null}
         onChange={onChange}
         variant="dialog"

@@ -15,8 +15,8 @@ export function Header() {
   }
 
   const listLanguages = [
-    { img: br, language: "pt-br" },
-    { img: en, language: "en-GB" },
+    { img: br, language: "pt" },
+    { img: en, language: "en" },
     { img: es, language: "es" },
   ]
 

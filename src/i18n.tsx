@@ -10,7 +10,11 @@ i18n
   .init({
     // Linguagem padrão utilizada
     fallbackLng: 'pt',
+    supportedLngs: ['en', 'es', 'pt'],
     debug: false,
+    backend: {
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/translation.json`,
+    },
     // Detecta e guarda um cookie em cache da linguagem fornecida
     detection: {
       order: ['queryString', 'cookie'],
