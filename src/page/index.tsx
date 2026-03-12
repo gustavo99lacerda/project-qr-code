@@ -1,6 +1,7 @@
 
 import ComoCriarSeuQrcode from '../components/ComoCriarSeuQrcode'
 import EscolheQrcode from '../components/EscolheQrcode'
+import Footer from '../components/Footer'
 import Header from '../components/Header'
 import TiposQrcode from '../components/TiposQrcode'
 import { BoxContent, StyledContainer, GridContainer } from './styles'
@@ -14,6 +15,7 @@ export function PaginaInicial() {
           <EscolheQrcode />
           <ComoCriarSeuQrcode />
           <TiposQrcode />
+          <Footer />
         </BoxContent>
       </StyledContainer>
     </GridContainer>

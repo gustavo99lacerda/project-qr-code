@@ -7,6 +7,9 @@
   "header": {
     "como_funciona": "Cómo funciona"
   },
+  "footer": {
+    "disclaimer": "Este proyecto fue desarrollado exclusivamente para fines educativos y de demostración de habilidades técnicas, sin ninguna finalidad comercial o lucrativa."
+  },
   "como_criar": {
     "titulo": "Cómo crear tu código QR",
     "escolha": "Elige el contenido de tu código QR",
@@ -129,7 +132,7 @@
     "carregando": "Cargando sugerencias",
     "escreva_endereco": "Escriba la dirección que desea compartir",
     "info": "Escanear el código QR abrirá la dirección completada."
-  },  
+  },
   "pagina_erros": {
     "titulo": "¡Ups! Tengo problemas para mostrar este contenido...",
     "texto_aviso": "Se produjo un error al cargar la página. Le sugerimos que haga clic en el botón de inicio para regresar a la página de inicio.",
