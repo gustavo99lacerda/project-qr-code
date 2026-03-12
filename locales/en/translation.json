@@ -7,6 +7,9 @@
     "header": {
         "como_funciona": "How it works"
     },
+    "footer": {
+        "disclaimer": "This project was developed exclusively for educational purposes and to demonstrate technical skills, without any commercial or lucrative purpose."
+    },
     "como_criar": {
         "titulo": "How to create your QR Code",
         "escolha": "Choose the content of your QR Code",
@@ -129,7 +132,7 @@
         "carregando": "Loading suggestions",
         "escreva_endereco": "Address you want to share",
         "info": "Scanning the QR Code will open the filled address."
-    },    
+    },
     "pagina_erros": {
         "titulo": "Oops! I'm having trouble displaying this content...",
         "texto_aviso": "An error occurred while loading the page. We suggest you click the home button to return to the home page.",

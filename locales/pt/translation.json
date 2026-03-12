@@ -7,6 +7,9 @@
   "header": {
     "como_funciona": "Como funciona"
   },
+  "footer": {
+    "disclaimer": "Este projeto foi desenvolvido exclusivamente para fins educacionais e de demonstração de habilidades técnicas, sem qualquer finalidade comercial ou lucrativa."
+  },
   "como_criar": {
     "titulo": "Como criar seu QR Code",
     "escolha": "Escolha o conteúdo do seu QR Code",
@@ -14,7 +17,7 @@
     "clique": "Clique em Gerar QR Code",
     "seu_qrcode": "Seu QR Code está pronto para o download!"
   },
-  "tipos_qrcode":{
+  "tipos_qrcode": {
     "titulo": "Tipos de QR Code",
     "url": "URL",
     "whatsapp": "Whatsapp",
@@ -35,7 +38,7 @@
     "wifi_desc": "Compartilhe o nome e senha de uma rede Wi-Fi",
     "gps_desc": "Compartilhe uma localização"
   },
-  "escolhe_qrcode":{
+  "escolhe_qrcode": {
     "titulo": "O conteúdo do QR Code será:",
     "url": "URL",
     "whatsapp": "Whatsapp",
@@ -47,13 +50,13 @@
     "wifi": "Wi-fi",
     "gps": "GPS"
   },
-  "botao":{
+  "botao": {
     "botao_gerar": "Gerar QR Code",
     "download": "Download",
     "png": "PNG (fundo transparente)",
     "svg": "SVG (alta resolução)"
   },
-  "validacao":{
+  "validacao": {
     "campo_obrigatorio": "Este campo é obrigatório!",
     "email_invalido": "Este email é inválido!"
   },
@@ -66,7 +69,7 @@
     "escreva_mensagem": "Mensagem do corpo do e-mail",
     "info": "Escanear o QR Code irá enviar este e-mail"
   },
-  "form_evento":{
+  "form_evento": {
     "escreva_nome": "Nome do evento",
     "escreva_local": "Local do evento",
     "nome_evento": "Nome do evento",
